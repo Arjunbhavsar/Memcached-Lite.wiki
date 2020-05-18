@@ -31,14 +31,39 @@ Server Functionality: -
 *  Multiple such clients can connect to the server at once and run the commands in parallel.
 *  The Concurrency is maintained using multithreading.
 
-##Test Cases
 ### Client1.java-
 * It’s the java file which will be responsible for generating the client-server interactive session.
 * Client1 accepts the input from the user and sends it to the server and gives a response of the server in the terminal.
 * It will run one command at a time.
 
 To Run:
+
 Go to src folder using Command- cd MemcachedClientServer/src/
+
 Run Following Command to Compile and Run.
 
 ![Client](https://github.com/Arjunbhavsar/Memcached-Lite/blob/master/Images/client1.png)
+
+## Test Cases
+### TestCase1.java-
+* To test the scaling testCase1.java is used.
+* It’s the client that is used to show the scaling capacity of the server.
+* It will make 1000 set commands in one go 
+* The server will respond with stored or not stored.
+* The following is the result of the same.
+* It takes 33.4 seconds to run for 1000 commands to run
+![testCase1](https://github.com/Arjunbhavsar/Memcached-Lite/blob/master/Images/testCase1.png)
+
+### TestCase2.java-
+* It’s the test case to run 1000 get commands in one flow on the single client.
+* It gives the values for all the searched key in the format below. 
+![testCase2](https://github.com/Arjunbhavsar/Memcached-Lite/blob/master/Images/testCase2.png)
+
+### TestCase3.java – 
+1)	Its client which runs 500 set and 500 get commands.
+![testCase3](https://github.com/Arjunbhavsar/Memcached-Lite/blob/master/Images/testCase3.png)
+
+### Concurrency –
+1	Have tried connecting 10 clients to the server once –
+2)	And I am able get the concurrent environment in all 10 clients.
+![Concurrency](https://github.com/Arjunbhavsar/Memcached-Lite/blob/master/Images/Concurrency.png)
