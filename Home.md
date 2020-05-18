@@ -1,4 +1,15 @@
 Welcome to the Memcached-Lite wiki!
+
+## Background:
+* The Memcached- lite is the Server that will provide a stable environment to save and retrieve data.
+* It will save the (Key, Value) pair and maintain the same repository for all the clients connected to the server.
+* The server communicates with clients using TCP as well as UDP connections.
+* This assignment uses a TCP connection to communicate with the server.
+* It only allows the key-value pair to set and get Commands.
+* There are multiple parameters for both the tags 
+1.  Set – It Has Key, Byte Size, Valid time, and the final value as parameters 
+2.  Get – It has Key as a parameter which will provide the value for that particular key if available.
+
 ## Design Details:
 This assignment is focused on client-server communication and stable data storage. Server.java is dependent on the client ‘ThreadHandler.java’ class for its execution.
 Server Functionality: -
