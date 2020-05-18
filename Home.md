@@ -2,14 +2,14 @@ Welcome to the Memcached-Lite wiki!
 Design Details:
 This assignment is focused on client-server communication and stable data storage. Server.java is dependent on the client ‘ThreadHandler.java’ class for its execution.
 Server Functionality: -
-1.  	Server Creates the Connection using Server Socket using one of the ports.
-2. 	Then it makes itself available for the clients to connect.
-3. 	Once the connection comes to the same port, and the address of the server connection gets established.
-4. 	Then the server assigns the client socket to the Socket object which is used for communication with clients.
-5. 	The Sockets contain input and output streams that are used to read and write respectively to the stream and send it to the client.
-6. 	Then socket, Input Stream, and output stream have been provided to thread class.
-7. 	Thread class takes the string and performs Set, Get operations on the input strings 
-8. 	And Saves the data to the CSV file.
-9. 	The server as running in the while loop becomes available for new client requests maintaining the concurrency, as we have client 1 in the running state.
-10. 	Hence By this way server creates a successful concurrent environment to handle multiple clients at a time.
-11. 	Here if the server gets disconnected, it still maintains the data it has earlier. For which it reads the data once the server loads again, also maintains a stable storage environment.
+1. Server Creates the Connection using Server Socket using one of the ports.
+2. Then it makes itself available for the clients to connect.
+3. Once the connection comes to the same port, and the address of the server connection gets established.
+4. Then the server assigns the client socket to the Socket object which is used for communication with clients.
+5. The Sockets contain input and output streams that are used to read and write respectively to the stream and send it to the client.
+6. Then socket, Input Stream, and output stream have been provided to thread class.
+7. Thread class takes the string and performs Set, Get operations on the input strings 
+8. And Saves the data to the CSV file.
+9. The server as running in the while loop becomes available for new client requests maintaining the concurrency, as we have client 1 in the running state.
+10. Hence By this way server creates a successful concurrent environment to handle multiple clients at a time.
+11. Here if the server gets disconnected, it still maintains the data it has earlier. For which it reads the data once the server loads again, also maintains a stable storage environment.
