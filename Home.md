@@ -17,7 +17,5 @@ Server Functionality: -
 
 ## Server1.java-
 1. It will give Handle all the client requests in a concurrent manner.
-
 2. Then go to the src directory and run the following commands to start the server.
-
 3.![Dashboard](https://github.com/Arjunbhavsar/Memcached-Lite/blob/master/Images/server.png)
