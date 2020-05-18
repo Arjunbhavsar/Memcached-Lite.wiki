@@ -30,3 +30,15 @@ Server Functionality: -
 *  It can send the multiple commands to the server and retrieves the response.
 *  Multiple such clients can connect to the server at once and run the commands in parallel.
 *  The Concurrency is maintained using multithreading.
+
+##Test Cases
+### Client1.java-
+* It’s the java file which will be responsible for generating the client-server interactive session.
+* Client1 accepts the input from the user and sends it to the server and gives a response of the server in the terminal.
+* It will run one command at a time.
+
+To Run:
+Go to src folder using Command- cd MemcachedClientServer/src/
+Run Following Command to Compile and Run.
+
+![Client](https://github.com/Arjunbhavsar/Memcached-Lite/blob/master/Images/client1.png)
