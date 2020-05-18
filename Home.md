@@ -18,4 +18,15 @@ Server Functionality: -
 ## Server1.java-
 1. It will give Handle all the client requests in a concurrent manner.
 2. Then go to the src directory and run the following commands to start the server.
-3.![Dashboard](https://github.com/Arjunbhavsar/Memcached-Lite/blob/master/Images/server.png)
+![Dashboard](https://github.com/Arjunbhavsar/Memcached-Lite/blob/master/Images/server.png)
+
+## Client Functionality: -
+*  The client has very fewer things to worry about as compared to the server.
+*  To establish the Connection clients generate the socket and provide the Address of the server and the port number to connect with.
+*  If the server is available to connect with then and then only the connection gets setup.
+*  Otherwise, it will give an exception as n server is available to connect.
+*  To read the data from the server continuously the client runs in the while loop.
+*  The client writes the commands in the output stream and retrieves the response of the server in the input stream.
+*  It can send the multiple commands to the server and retrieves the response.
+*  Multiple such clients can connect to the server at once and run the commands in parallel.
+*  The Concurrency is maintained using multithreading.
