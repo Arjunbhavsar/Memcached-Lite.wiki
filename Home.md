@@ -1,5 +1,5 @@
 Welcome to the Memcached-Lite wiki!
-Design Details:
+## Design Details:
 This assignment is focused on client-server communication and stable data storage. Server.java is dependent on the client ‘ThreadHandler.java’ class for its execution.
 Server Functionality: -
 1. Server Creates the Connection using Server Socket using one of the ports.
@@ -13,3 +13,8 @@ Server Functionality: -
 9. The server as running in the while loop becomes available for new client requests maintaining the concurrency, as we have client 1 in the running state.
 10. Hence By this way server creates a successful concurrent environment to handle multiple clients at a time.
 11. Here if the server gets disconnected, it still maintains the data it has earlier. For which it reads the data once the server loads again, also maintains a stable storage environment.
+
+
+## Server1.java-
+1)	It will give Handle all the client requests in a concurrent manner.
+2)	Then go to the src directory and run the following commands to start the server.
